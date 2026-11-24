@@ -1,6 +1,11 @@
 {
   "files": [
     {
+      "channel": "prodavaonica",
+      "filename": "prodavaonica_20261124_153306_3f230c27a8c9.csv",
+      "replaced_at": "2026-11-24T15:33:06.043302+01:00"
+    },
+    {
       "channel": "webshop",
       "filename": "webshop_20261121_160408_843808190c2f.csv",
       "replaced_at": "2026-11-21T16:04:08.480868+01:00"
