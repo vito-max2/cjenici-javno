@@ -2,6 +2,11 @@
   "files": [
     {
       "channel": "webshop",
+      "filename": "webshop_20261202_231641_0faa9e728745.csv",
+      "replaced_at": "2026-12-02T23:16:41.340488+01:00"
+    },
+    {
+      "channel": "webshop",
       "filename": "webshop_20261128_165636_37218d670899.csv",
       "replaced_at": "2026-11-28T16:56:36.393300+01:00"
     },
@@ -19,31 +24,6 @@
       "channel": "webshop",
       "filename": "webshop_20261120_115335_779960de132f.csv",
       "replaced_at": "2026-11-20T11:53:35.548361+01:00"
-    },
-    {
-      "channel": "webshop",
-      "filename": "webshop_20261117_151626_356313058b52.csv",
-      "replaced_at": "2026-11-17T15:16:26.937467+01:00"
-    },
-    {
-      "channel": "webshop",
-      "filename": "webshop_20261117_143419_6a49e73c849d.csv",
-      "replaced_at": "2026-11-17T14:34:19.091879+01:00"
-    },
-    {
-      "channel": "webshop",
-      "filename": "webshop_20261117_122505_56b28a730148.csv",
-      "replaced_at": "2026-11-17T12:25:05.072421+01:00"
-    },
-    {
-      "channel": "prodavaonica",
-      "filename": "prodavaonica_20261117_122505_a8646ecf9d2b.csv",
-      "replaced_at": "2026-11-17T12:25:05.072421+01:00"
-    },
-    {
-      "channel": "prodavaonica",
-      "filename": "prodavaonica_20261117_110110_1fba5145d4ee.csv",
-      "replaced_at": "2026-11-17T11:01:10.693452+01:00"
     }
   ]
 }
