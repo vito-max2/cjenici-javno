@@ -2,6 +2,11 @@
   "files": [
     {
       "channel": "webshop",
+      "filename": "webshop_20261222_154614_67121a855d46.csv",
+      "replaced_at": "2026-12-22T15:46:14.774986+01:00"
+    },
+    {
+      "channel": "webshop",
       "filename": "webshop_20261221_173326_0197e309d0d4.csv",
       "replaced_at": "2026-12-21T17:33:26.191938+01:00"
     },
